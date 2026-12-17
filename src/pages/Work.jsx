@@ -13,6 +13,7 @@ function Work() {
             date={project.date}
             description={project.description}
             image={project.image}
+            link={project.link}
             repo={project.repo}
           />
         ))}
