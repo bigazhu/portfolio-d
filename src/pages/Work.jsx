@@ -4,7 +4,7 @@ import project from '../data/project'
 function Work() {
   return (
     <div className="p-8">
-      <h2 className="text-3xl font-bold mb-6">My Work</h2>
+      <h2 className="text-3xl font-bold text-indigo-600 dark:text-indigo-300 mb-6">My Work</h2>
       <div className="grid grid-cols-2 gap-6">
         {project.map(project => (
           <ProjectCard

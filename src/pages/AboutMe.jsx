@@ -27,11 +27,11 @@ function getMapUrl(map) {
 function About() {
   return (
     <div className="p-8 max-w-5xl mx-auto">
-      <h2 className="text-3xl font-bold text-indigo-600 mb-6">About Me</h2>
+      <h2 className="text-3xl font-bold text-indigo-600 dark:text-indigo-300 mb-6">About Me</h2>
 
-      <div className="flex flex-col md:flex-row items-center gap-8 bg-white rounded-lg shadow p-6">
-        <img src="images/me.jpg" className="w-40 h-40 rounded-full object-cover" />
-        <p className="text-gray-600 text-lg">
+      <div className="flex flex-col md:flex-row items-center gap-8 bg-white dark:bg-gray-800 rounded-lg shadow p-6">
+        <img src="images/me.jpg" alt="Andy Zhu" className="w-40 h-40 rounded-full object-cover" />
+        <p className="text-gray-600 dark:text-gray-300 text-lg">
           I'm Andy Zhu, a senior at Oakland Technical High School. I'm a help desk intern at SOM
           (Skidmore, Owings &amp; Merrill), where I set up workstations, re-image laptops, and manage
           support tickets. I speak English, Cantonese, and Mandarin, and I plan to major in
@@ -39,29 +39,29 @@ function About() {
         </p>
       </div>
 
-      <h3 className="text-2xl font-bold text-indigo-600 mt-10 mb-4">My Interests</h3>
+      <h3 className="text-2xl font-bold text-indigo-600 dark:text-indigo-300 mt-10 mb-4">My Interests</h3>
       <div className="grid md:grid-cols-3 gap-6">
-        <div className="bg-white rounded-lg shadow p-6">
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
           <h4 className="text-xl font-bold">Hobbies</h4>
-          <p className="text-gray-600 mt-2">I like to go hiking, working out, and getting lunch with friends.</p>
+          <p className="text-gray-600 dark:text-gray-300 mt-2">I like to go hiking, working out, and getting lunch with friends.</p>
         </div>
-        <div className="bg-white rounded-lg shadow p-6">
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
           <h4 className="text-xl font-bold">Education</h4>
-          <p className="text-gray-600 mt-2">I am a current senior at Oakland Technical High School.</p>
+          <p className="text-gray-600 dark:text-gray-300 mt-2">I am a current senior at Oakland Technical High School.</p>
         </div>
-        <div className="bg-white rounded-lg shadow p-6">
+        <div className="bg-white dark:bg-gray-800 rounded-lg shadow p-6">
           <h4 className="text-xl font-bold">Experience</h4>
-          <p className="text-gray-600 mt-2">I am a current help desk intern at SOM (Skidmore, Owings &amp; Merrill).</p>
+          <p className="text-gray-600 dark:text-gray-300 mt-2">I am a current help desk intern at SOM (Skidmore, Owings &amp; Merrill).</p>
         </div>
       </div>
 
-      <h3 className="text-2xl font-bold text-indigo-600 mt-10 mb-4">My Oakland / Bay Area Recommendations</h3>
+      <h3 className="text-2xl font-bold text-indigo-600 dark:text-indigo-300 mt-10 mb-4">My Oakland / Bay Area Recommendations</h3>
       <div className="grid md:grid-cols-3 gap-6">
         {recommendations.map(rec => (
-          <div key={rec.category} className="bg-white rounded-lg shadow p-6 border-t-4 border-indigo-600 flex flex-col">
-            <p className="text-sm font-semibold text-indigo-600 uppercase">{rec.category}</p>
+          <div key={rec.category} className="bg-white dark:bg-gray-800 rounded-lg shadow p-6 border-t-4 border-indigo-600 flex flex-col">
+            <p className="text-sm font-semibold text-indigo-600 dark:text-indigo-300 uppercase">{rec.category}</p>
             <h4 className="text-xl font-bold mt-1">{rec.place}</h4>
-            <p className="text-gray-600 mt-2">{rec.review}</p>
+            <p className="text-gray-600 dark:text-gray-300 mt-2">{rec.review}</p>
             {rec.map && (
               <div className="mt-auto pt-4">
                 <iframe

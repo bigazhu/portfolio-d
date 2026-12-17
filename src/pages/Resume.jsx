@@ -1,7 +1,7 @@
 function Resume() {
   return (
     <div className="p-8 max-w-4xl mx-auto">
-      <h2 className="text-3xl font-bold text-indigo-600">Resume</h2>
+      <h2 className="text-3xl font-bold text-indigo-600 dark:text-indigo-300">Resume</h2>
 
       <div className="flex flex-wrap gap-4 mt-4">
         <a
