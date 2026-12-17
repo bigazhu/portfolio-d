@@ -13,7 +13,7 @@ const projects = [
     description: "A one page bio styled with CSS.",
     image: "images/projectcarcard2.png",
     link: "https://bigazhu.github.io/Fav-Cars/",
-    repo: "https://github.com/bigazhu/mystery-game.git"
+    repo: "https://github.com/bigazhu/Fav-Cars.git"
   },
   {
     title: "Oakland Tech Science Olympiad Club Website",
