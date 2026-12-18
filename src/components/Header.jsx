@@ -15,7 +15,7 @@ function Header(props) {
           onClick={props.onToggleDark}
           className="bg-white text-indigo-600 font-semibold px-3 py-1 rounded-lg hover:bg-indigo-100"
         >
-          {props.dark ? '☀️ Light' : '🌙 Dark'}
+          {props.dark ? ' Light' : ' Dark'}
         </button>
       </div>
     </header>
